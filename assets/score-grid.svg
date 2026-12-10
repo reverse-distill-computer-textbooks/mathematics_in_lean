@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-labelledby="title desc">
+<title id="title">Finite camera score totals</title><desc id="desc">Baseline scores 1, 5, 9 add to 15; increments 2, 4, 6 add to 12. Combined scores 3, 9, 15 add to 27.</desc>
+<rect x="1" y="1" width="598" height="238" rx="14" fill="#eef5ff" stroke="#456488"/>
+<g fill="#142538" font-family="system-ui,sans-serif" font-size="22" text-anchor="middle">
+<text y="44"><tspan x="98">Camera</tspan><tspan x="246">Baseline</tspan><tspan x="390">Increment</tspan><tspan x="524">Combined</tspan></text>
+<text y="88"><tspan x="98">0</tspan><tspan x="246">1</tspan><tspan x="390">2</tspan><tspan x="524">3</tspan></text>
+<text y="124"><tspan x="98">2</tspan><tspan x="246">5</tspan><tspan x="390">4</tspan><tspan x="524">9</tspan></text>
+<text y="160"><tspan x="98">4</tspan><tspan x="246">9</tspan><tspan x="390">6</tspan><tspan x="524">15</tspan></text>
+<text y="208" font-weight="bold"><tspan x="98">Total</tspan><tspan x="246">15</tspan><tspan x="390">12</tspan><tspan x="524">27</tspan></text>
+</g><path d="M24 62H576 M24 180H576" stroke="#456488"/>
+</svg>

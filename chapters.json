@@ -1,0 +1,72 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Introduction",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Basics",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Logic",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Sets and Functions",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Elementary Number Theory",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Discrete Mathematics",
+    "part": "Discrete and algebraic structures"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Structures",
+    "part": "Discrete and algebraic structures"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Hierarchies",
+    "part": "Discrete and algebraic structures"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Groups and Rings",
+    "part": "Discrete and algebraic structures"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Linear Algebra",
+    "part": "Linear algebra and analysis"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Topology",
+    "part": "Linear algebra and analysis"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Differential Calculus",
+    "part": "Linear algebra and analysis"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Integration and Measure Theory",
+    "part": "Linear algebra and analysis"
+  }
+]
